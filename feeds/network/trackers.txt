@@ -84444,7 +84444,6 @@ vinted.safe-onboarding.lat
 vinted.sale-379201.me
 vinted.sale373.help
 vinted.sale53423.com
-vinted.sale587.me
 vinted.sale6776.me
 vinted.sale821.me
 vinted.sale826.help
@@ -84543,7 +84542,6 @@ vinted.verification1c.com
 vinted.verificationpage463.com
 vinted.verifpage.com
 vinted.verkauft.cash
-vinted.vinted-sale823742981.com
 vinted.vkupteraz.bond
 vinted.vkupteraz.top
 vinted.vudoferta.sbs
